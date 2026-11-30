@@ -76,9 +76,9 @@
       },
       "Unfucked": {
         "type": "Direct",
-        "requested": "[0.0.1-beta.52, )",
-        "resolved": "0.0.1-beta.52",
-        "contentHash": "EbURblbo6xTdgZ/eq/KptTRaEUPVUDIKWVz5ik8Z0MwV6r8VrweT8WBL+91oWniHZ/bOZCvO9ay49L9QA6lMig=="
+        "requested": "[0.0.1-beta.67, )",
+        "resolved": "0.0.1-beta.67",
+        "contentHash": "xmmC1XskFXLSaLzyQCl39sfKyv/B0PWPjJS3y4JrgfYgq6TxEBN60R6ueLI8GM/Obwo0+YOHyc8RZiTSDLlXWA=="
       },
       "Unfucked.DateTime": {
         "type": "Direct",
